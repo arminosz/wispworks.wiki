@@ -102,7 +102,7 @@ recipes:
 ```
 
 * You can add as many as you want, e.g., `emerald: diamond, iron_ingot`
-* Use official Bukkit/Spigot [[Material names](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
+* Use official Bukkit/Spigot material names [[Check Here]](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
 * Plugin special items can be commented out:
 ```yaml 
 #mutation_bonemeal: bone_meal, nether_wart, gold_ingot
