@@ -1,8 +1,12 @@
-
 <h1>WispWorks Wiki</h1>
 <p>⚠️ <strong>Note:</strong> WispWorks is currently in <strong>ALPHA</strong>. Features may change, and bugs are expected.</p>
 <hr>
 <h2>📖 Quick Links</h2>
+<p align="left">
+  <a href="https://discord.gg/rPnNBDGS6k">
+    <img src="https://img.shields.io/badge/JOIN_OUR_DISCORD-5662f6?logo=discord&logoColor=white&style=flat-square" alt="Discord">
+  </a>
+</p>
 <ul>
 <li>
 <p><a href="https://github.com/arminosz/wispworks/wiki/Configuration">Configuration</a> – Full config.yml reference</p>
