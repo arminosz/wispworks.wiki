@@ -16,9 +16,6 @@
 <li>
 <p><a href="">Mutations</a> – Mob and plant transformations</p>
 </li>
-<li>
-<p><a href="">Commands &amp; Permissions</a> – Full command list and permission nodes</p>
-</li>
 </ul>
 <hr>
 <h2>✨ Features Overview</h2>
