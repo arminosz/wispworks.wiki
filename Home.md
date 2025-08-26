@@ -85,13 +85,3 @@ wispworks.ritual | Perform rituals | true
 <hr>
 <h2>💬 Community &amp; Support</h2>
 <p>Join our <a href="https://discord.gg/rPnNBDGS6k">Discord server</a> to discuss features, report bugs, and suggest improvements.</p>
-<hr>
-<h2>📚 Learn More</h2>
-<ul>
-<li>
-<p><a href="https://github.com/arminosz/wispworks/wiki">Full Wiki Home</a></p>
-</li>
-<li>
-<p><a href="https://github.com/arminosz/wispworks">Source Code</a></p>
-</li>
-</ul>
