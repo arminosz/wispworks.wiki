@@ -199,7 +199,6 @@ Properties depend on the `effect-type`. Examples:
 
 ## 📚 Related Wiki Pages
 
-
-* [[Magic Cauldrons]()](Magic-Cauldrons) – Complementary crafting system
-* [[Mutations]()](Mutations) – Transform mobs and plants
-* [[Commands & Permissions]()](Commands-and-Permissions) – Full list of commands and permission nodes
+<p><a href="https://github.com/arminosz/wispworks/wiki/Magic-Cauldrons">Magic Cauldrons</a>
+<p><a href="https://github.com/arminosz/wispworks/wiki/Configuration">Configuration</a>
+<p><a href="https://github.com/arminosz/wispworks/wiki/Mutations">Mutations</a>
