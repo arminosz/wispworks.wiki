@@ -6,6 +6,9 @@
   <a href="https://discord.gg/rPnNBDGS6k">
     <img src="https://img.shields.io/badge/JOIN_OUR_DISCORD-5662f6?logo=discord&logoColor=white&style=flat-square" alt="Discord">
   </a>
+  <a href="https://www.spigotmc.org/resources/wispworks.128346/">
+    <img src="https://img.shields.io/badge/SPIGOT-ffd000?logo=spigot&logoColor=white&style=flat-square" alt="Spigot">
+  </a>
 </p>
 <ul>
 <li>
