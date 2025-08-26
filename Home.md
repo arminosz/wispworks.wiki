@@ -5,7 +5,7 @@
 <h2>📖 Quick Links</h2>
 <ul>
 <li>
-<p><a href="">Configuration</a> – Full config.yml reference</p>
+<p><a href="https://github.com/arminosz/wispworks/wiki/Configuration">Configuration</a> – Full config.yml reference</p>
 </li>
 <li>
 <p><a href="">Rituals</a> – How to create and perform rituals</p>
