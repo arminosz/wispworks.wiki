@@ -136,9 +136,8 @@ messages:
 
 ---
 
-## 🔗 Related Wiki Pages
+## 📚 Related Wiki Pages
 
-* [[Rituals]()](Rituals) – Detailed explanation of all rituals.
-* [[Magic Cauldrons]()](Magic-Cauldrons) – Full crafting and recipe guide.
-* [[Mutations]()](Mutations) – How to configure animal and plant transformations.
-* [[Commands & Permissions]()](Commands-and-Permissions) – Complete list of commands and permissions.
+<p><a href="https://github.com/arminosz/wispworks/wiki/Rituals">Rituals</a>
+<p><a href="https://github.com/arminosz/wispworks/wiki/Magic-Cauldrons">Magic Cauldrons</a>
+<p><a href="https://github.com/arminosz/wispworks/wiki/Mutations">Mutations</a>
