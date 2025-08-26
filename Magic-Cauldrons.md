@@ -50,8 +50,8 @@ recipes:
 ```
 
 * `RESULT: ingredient1, ingredient2, ...`
-* Ingredients must use **valid Bukkit Material names** ([[link](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)).
-* Magical items (`mutation_bonemeal`, `mutation_apple`) can be customized or disabled.
+* Ingredients must use **valid Bukkit Material names** [[Check here]](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html).
+* Magical items (`mutation_bonemeal`, `mutation_apple`) can be customized or disabled (commented out).
 
 ---
 
